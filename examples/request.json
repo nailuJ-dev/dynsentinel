@@ -1,0 +1,5 @@
+{
+  "profile": {"channel_names":["pressure_kpa","temperature_c"],"baseline":[100.0,20.0],"state_scale":[2.0,1.0],"expected_derivative":[0.0,0.0],"derivative_scale":[2.0,1.0]},
+  "config":{"state_weight":0.4,"derivative_weight":0.6,"threshold":2.5,"min_samples":3},
+  "samples":[{"timestamp_micros":0,"values":[100.0,20.0]},{"timestamp_micros":1000000,"values":[100.2,20.1]},{"timestamp_micros":2000000,"values":[100.1,20.0]}]
+}
