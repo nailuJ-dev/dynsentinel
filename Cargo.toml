@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/dynsentinel-core",
+  "crates/dynsentinel-service",
   "crates/dynsentinel-cli",
 ]
 
